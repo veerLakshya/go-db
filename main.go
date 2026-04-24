@@ -4,6 +4,7 @@ import (
 	"flag"
 	"log"
 
+	"github.com/veerLakshya/go-db/config"
 	"github.com/veerLakshya/go-db/server"
 )
 
